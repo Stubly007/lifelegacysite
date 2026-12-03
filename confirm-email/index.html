@@ -18,7 +18,7 @@
 <script>
   // A button (not an automatic call) because mail scanners follow links.
   // SUPABASE_URL comes from config/app_config.json when the site is built.
-  var SUPABASE_URL = '<SUPABASE_URL>';
+  var SUPABASE_URL = 'https://nnuzimabilcskutqyokp.supabase.co';
   var EDGE_URL = SUPABASE_URL.indexOf('https://') === 0
     ? SUPABASE_URL.replace(/\/+$/, '') + '/functions/v1/email-change-confirm' : '';
   var t = new URLSearchParams(location.hash.slice(1)).get('t') || '';
